@@ -147,7 +147,7 @@ export GLFW_IM_MODULE=ibus
 export PATH="$HOME/riscv64/riscv/bin:$PATH"
 
 # Pi
-export PATH="/home/trbla/.local/share/pi-node/node-v22.23.2-linux-x64/bin:$PATH"
+export PATH="/home/trbla/.local/share/pi-node/current/bin:$PATH"
 
 # bcc
 export PATH="$PATH:/usr/share/bcc/tools"
