@@ -9,5 +9,3 @@ vim.opt.shiftwidth = 4 -- 自动缩进（>>、<<）的步长
 vim.opt.expandtab = true -- 将 Tab 转换为空格
 -- 关闭 LSP 的 documentHighlight 功能
 vim.lsp.handlers["textDocument/documentHighlight"] = function() end
--- 所有模式都用块状光标
-vim.opt.guicursor = "a:block"
